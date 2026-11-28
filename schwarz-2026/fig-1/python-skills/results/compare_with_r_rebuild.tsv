@@ -1,0 +1,8 @@
+check	value
+animals_in_both	72
+rg_counts_identical	True
+spearman_R_slingshot_median_vs_py_median_t	0.79
+spearman_R_slingshot_median_vs_py_median_palantir	0.804
+spearman_R_slingshot_median_vs_py_median_dpt	-0.564
+spearman_R_slingshot_median_vs_py_frac_cycling	-0.718
+spearman_R_frac_rg2_vs_py_frac_cycling	-0.71
