@@ -1,0 +1,8 @@
+rg_split_cut	0.2416
+rg_mixture_means	0.1586,0.2883
+rg_mixture_weights	0.620,0.380
+pooled_lm_estimate	-0.0174
+pooled_lm_p	0.01894
+pooled_wilcox_p	0.0149
+dpt_pooled_lm_estimate	-0.1212
+dpt_pooled_lm_p	0.007908

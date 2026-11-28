@@ -1,0 +1,4 @@
+# large intermediates (rebuilt by 01_build_trajectory.R)
+work/
+.Rhistory
+.RData
